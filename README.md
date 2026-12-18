@@ -1,4 +1,4 @@
-# terraform-module-subnet
+# Terraform-Module-Subnet
 
 Terraform module to create an AWS Subnet inside an existing VPC.
 
